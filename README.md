@@ -114,7 +114,7 @@ The application includes:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/nothatone/Expense-tracker.git
 cd Expense-Tracker
 ```
 
