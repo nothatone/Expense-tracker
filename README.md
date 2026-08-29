@@ -121,14 +121,14 @@ cd Expense-Tracker
 ### 2. Install frontend dependencies
 
 ```bash
-cd frontend
+cd expense-tracker-frontend
 npm install
 ```
 
 ### 3. Install backend dependencies
 
 ```bash
-cd ../backend
+cd /expense-tracker-backend
 npm install
 ```
 
